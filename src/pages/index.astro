@@ -1,0 +1,11 @@
+---
+import Welcome from '../components/Welcome.astro';
+import WorkInProgress from '../components/WorkInProgress.astro';
+import Layout from '../layouts/Layout.astro';
+
+const isWorkInProgress = import.meta.env.SITE_MODE === 'wip';
+---
+
+<Layout title={isWorkInProgress ? 'Work in progress | cmarin.dev' : undefined}>
+	{isWorkInProgress ? <WorkInProgress /> : <Welcome />}
+</Layout>
