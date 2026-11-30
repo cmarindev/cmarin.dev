@@ -1,3 +1,6 @@
 {
-  "name": "cmarindev"
+  "name": "cmarindev",
+  "assets": {
+    "directory": "./dist"
+  }
 }
